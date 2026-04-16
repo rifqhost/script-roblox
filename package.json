@@ -1,0 +1,38 @@
+{
+  "name": "website-roblox-script",
+  "version": "1.0.0",
+  "description": "Roblox Script Collection Website with JSON Database",
+  "main": "server.js",
+  "scripts": {
+    "server": "node server.js",
+    "client": "cd client && npm start",
+    "client:build": "cd client && npm run build",
+    "client:install": "cd client && npm install",
+    "start": "node server.js",
+    "dev": "start /b npm run server && npm run client"
+  },
+  "keywords": [
+    "roblox",
+    "script",
+    "collection",
+    "crud"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-csrf": "^0.3.4",
+    "express-rate-limit": "^8.3.2",
+    "express-validator": "^7.3.2",
+    "helmet": "^8.1.0",
+    "hpp": "^0.2.3",
+    "jsonwebtoken": "^9.0.3",
+    "uuid": "^13.0.0",
+    "xss-clean": "^0.1.4"
+  }
+}
